@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Body */
+body {
+    background: #ffffff;
+}
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f8f8;
+}
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0aa0e6;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+.nav-links a:hover {
+    color: #0dbc9a;
+}
+/* registration_form */
+form{
+    padding-bottom: 12px;
+    padding-top: 12px;
+}
+.container {
+    max-width: 620px;
+    background-image: url(s3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border: 0.5px solid black;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 11px 22px rgb(128, 128, 128);
+}
+h2 {
+    margin-bottom: 6px;
+    font-size: 22px;
+}
+.desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.col {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 20px;
+    border: none;
+    background: #ececec;
+    outline: none;
+    font-size: 13px;
+}
+
+textarea {
+    height: 90px;
+    resize: none;
+    border-radius: 14px;
+}
+
+.gender {
+    display: flex;
+    gap: 40px;
+    margin-top: 5px;
+}
+
+.gender label {
+    font-weight: normal;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.phone-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #ececec;
+    padding: 10px 14px;
+    border-radius: 20px;
+}
+.phone-box span {
+    font-size: 16px;
+}
+.phone-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    flex: 1;
+    font-size: 13px;
+}
+.checkbox {
+    display: flex;
+    gap: 8px;
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.checkbox input {
+    margin-top: 2px;
+}
+.btn {
+    display: block;
+    margin: auto;
+    padding: 10px 30px;
+    background: #0aa89e;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.btn:hover {
+    background: #088f87;
+}
+/* footer */
+footer{
+    margin-top: 16px;
+}
+.site-footer {
+    width: 100%;
+}
+.newsletter-section {
+    background-color: #0047AB; 
+    color: white;
+    padding: 40px 100px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.newsletter-content {
+    flex-grow: 1;
+}
+.subscribe-text {
+    font-size: 16px;
+    margin-bottom: 5px;
+    opacity: 0.8;
+}
+.update-text {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.newsletter-form input[type="email"] {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    width: 300px;
+    font-size: 16px;
+}
+.newsletter-form button {
+    background-color: #000; /* Black button */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.newsletter-form button:hover {
+    background-color: #333;
+}
+.main-footer {
+    background-color: #191932; 
+    color: #ccc; 
+    padding: 50px 100px 20px 100px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr; 
+    gap: 30px;
+    padding-bottom: 40px;
+}
+.footer-col h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.footer-col p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+/* Styling for the list columns */
+.links ul, .services ul {
+    list-style: none;
+}
+.links li, .services li {
+    margin-bottom: 10px;
+}
+.links a, .services a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.links a:hover, .services a:hover {
+    color: white;
+}
+/* Medcare Info Contact Styling */
+.contact-info {
+    display: flex;
+    align-items: center;
+}
+.contact-info i {
+    margin-right: 10px;
+    color: white; 
+}
+.appointment .call-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #ccc;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.appointment .call-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: white;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    font-size: 13px;
+    color: #999;
+}
+.social-icons a {
+    color: #ccc;
+    font-size: 18px;
+    margin-left: 15px;
+    background-color: #0047AB; 
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+.social-icons a:hover {
+    background-color: white;
+    color: #0047AB;
+}
+
+@media (max-width: 992px) {
+    .newsletter-section, .main-footer {
+        padding: 30px 50px;
+    }
+    .newsletter-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .newsletter-form {
+        flex-direction: column;
+    }
+    .newsletter-form input[type="email"], .newsletter-form button {
+        width: 100%;
+        max-width: 300px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-col.about p.contact-info {
+        justify-content: center;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .social-icons {
+        margin-left: 0; /* Remove existing margin */
+    }
+    .social-icons a {
+        margin: 0 5px; /* Add small space between icons */
+    }
+}

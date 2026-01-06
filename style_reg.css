@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Body */
+body {
+    background: #ffffff;
+}
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f8f8;
+}
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0aa0e6;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+.nav-links a:hover {
+    color: #0dbc9a;
+}
+/* HERO SECTION */
+.head-main{
+    background: url(21-collaborative-care-banner.png)no-repeat center center/cover;
+    height: 85vh;
+}
+
+/* box */
+.trust-section {
+    padding: 60px 20px;
+    text-align: center;
+    /* background-color: #f8f8f8; Off-white background */
+    font-family: Arial, sans-serif;
+}
+.main-title {
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.sub-title {
+    font-size: 1em;
+    font-weight: 500;
+    margin-bottom: 40px;
+    color: #333;
+}
+p{
+    color: #555;
+    font-style: italic;
+}
+.features-container {
+    display: flex;
+    justify-content: center; 
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px; 
+}
+/* Card Styling */
+.feature-card {
+    flex: 1; /* Allows the card to grow/shrink equally */
+    max-width: 280px; 
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #eee; 
+}
+.feature-card.highlighted {
+    color: black; 
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.3);
+}
+.feature-card.highlighted:hover{
+    background-color: #0dbc9a;
+    color: #ffffff;
+    p{
+        color: #eee;
+    }
+}
+.feature-card.highlighted .icon {
+    color: white; 
+}
+.feature-card.highlighted .card-title {
+    font-weight: 700;
+}
+.card-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.card-text {
+    font-size: 0.9em;
+    color: #555;
+    font-style: normal;
+}
+.feature-card.highlighted .card-text {
+    color: #555;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+    font-style: oblique;
+}
+/* Responsive Design */
+@media (max-width: 992px) {
+    .features-container {
+        /* Allow cards to wrap to a new line */
+        flex-wrap: wrap; 
+        gap: 15px;
+    }
+    .feature-card {
+        flex: 1 1 45%; /* Two cards per row */
+        max-width: none;
+    }
+}
+@media (max-width: 576px) {
+    .features-container {
+        flex-direction: column; /* Stack cards vertically on mobile */
+    }
+    .feature-card {
+        flex: 1 1 100%; /* One card per row */
+        max-width: none;
+    }
+}
+
+/* footer */
+.site-footer {
+    width: 100%;
+}
+.newsletter-section {
+    background-color: #0047AB; 
+    color: white;
+    padding: 40px 100px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.newsletter-content {
+    flex-grow: 1;
+}
+.subscribe-text {
+    font-size: 16px;
+    margin-bottom: 5px;
+    opacity: 0.8;
+}
+.update-text {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.newsletter-form input[type="email"] {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    width: 300px;
+    font-size: 16px;
+}
+.newsletter-form button {
+    background-color: #000; /* Black button */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.newsletter-form button:hover {
+    background-color: #333;
+}
+.main-footer {
+    background-color: #191932; 
+    color: #ccc; 
+    padding: 50px 100px 20px 100px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr; 
+    gap: 30px;
+    padding-bottom: 40px;
+}
+.footer-col h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.footer-col p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+/* Styling for the list columns */
+.links ul, .services ul {
+    list-style: none;
+}
+.links li, .services li {
+    margin-bottom: 10px;
+}
+.links a, .services a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.links a:hover, .services a:hover {
+    color: white;
+}
+/* Medcare Info Contact Styling */
+.contact-info {
+    display: flex;
+    align-items: center;
+}
+.contact-info i {
+    margin-right: 10px;
+    color: white; 
+}
+.appointment .call-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #ccc;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.appointment .call-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: white;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    font-size: 13px;
+    color: #999;
+}
+.social-icons a {
+    color: #ccc;
+    font-size: 18px;
+    margin-left: 15px;
+    background-color: #0047AB; 
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+.social-icons a:hover {
+    background-color: white;
+    color: #0047AB;
+}
+
+@media (max-width: 992px) {
+    .newsletter-section, .main-footer {
+        padding: 30px 50px;
+    }
+    .newsletter-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .newsletter-form {
+        flex-direction: column;
+    }
+    .newsletter-form input[type="email"], .newsletter-form button {
+        width: 100%;
+        max-width: 300px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-col.about p.contact-info {
+        justify-content: center;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .social-icons {
+        margin-left: 0; /* Remove existing margin */
+    }
+    .social-icons a {
+        margin: 0 5px; /* Add small space between icons */
+    }
+}
